@@ -1,0 +1,30 @@
+# sets the theme
+theme = "nord"
+
+[editor]
+line-number = "relative"
+scroll-lines = 7
+completion-timeout = 5
+completion-replace = true
+clipboard-provider = "wayland"
+bufferline = "always"
+rulers = [80]
+
+[editor.soft-wrap]
+enable = true
+
+[editor.statusline]
+left = ["mode", "spinner", "file-name", "read-only-indicator", "file-modification-indicator"]
+center = ["version-control"]
+right = ["diagnostics", "workspace-diagnostics", "selections", "register", "position", "total-line-numbers", "file-encoding"]
+
+[editor.auto-save]
+after-delay.enable = true
+after-delay.timeout = 500
+
+[editor.inline-diagnostics]
+cursor-line = "hint"
+other-lines = "hint"
+
+[editor.file-picker]
+hidden = false

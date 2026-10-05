@@ -1,0 +1,61 @@
+[[language]]
+name = "rust"
+auto-format = true
+rulers = [100]
+
+[language-server.rust-analyzer.config]
+cargo = { allFeatures = true}
+procMacro = { enable = true }
+imports = { granularity.group = "item", prefix = "by_crate" }
+
+[language-server.terraform-ls]
+command = "terraform-ls"
+args ["serve"]
+
+[[language]]
+name "hcl"
+language-servers = [
+    { name = "terraform-ls" },
+]
+
+[language-server.biome]
+command = "biome"
+args ["lsp-proxy"]
+
+[[language]]
+name = "javascript"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+auto-format = true
+
+[[language]]
+name = "typescript"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+auto-format = true
+
+[[language]]
+name = "tsx"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+auto-format = true
+
+[[language]]
+name = "jsx"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+auto-format = true
+
+[[language]]
+name = "json"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+
+[language-server.tinymist]
+command = "tinymist"
+config = { formatterMode = "typststyle" }
+
+[[language]]
+name "typst"
+language-servers = ["tinymist"]
+formatter = { command = "typststyle" }
+auto-format = true
+
+[[language]]
+name "markdown"
+rulers = [80]
