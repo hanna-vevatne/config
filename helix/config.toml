@@ -20,8 +20,9 @@ right = ["diagnostics", "workspace-diagnostics", "selections", "register", "posi
 
 [editor.auto-save]
 after-delay.enable = true
-after-delay.timeout = 500
-
+after-delay.timeout = 3000   
+focus-lost = true
+ 
 [editor.inline-diagnostics]
 cursor-line = "hint"
 other-lines = "hint"

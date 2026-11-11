@@ -1,40 +1,40 @@
-[[language]]
-name = "rust"
-auto-format = true
-rulers = [100]
-
-[language-server.rust-analyzer.config]
-cargo = { allFeatures = true}
-procMacro = { enable = true }
-imports = { granularity.group = "item", prefix = "by_crate" }
-
-[language-server.terraform-ls]
-command = "terraform-ls"
-args = ["serve"]
-
-[[language]]
-name = "hcl"
-language-servers = [
-    { name = "terraform-ls" },
-]
+# ───────── Language servers ─────────
 
 [language-server.biome]
 command = "biome"
 args = ["lsp-proxy"]
 
-[[language]]
-name = "javascript"
-language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
-auto-format = true
+[language-server.terraform-ls]
+command = "terraform-ls"
+args = ["serve"]
+
+[language-server.tinymist]
+command = "tinymist"
+config = { formatterMode = "typstyle" }
+
+[language-server.rust-analyzer.config]
+cargo.features = "all"
+procMacro.enable = true
+imports.granularity.group = "item"
+imports.prefix = "by_crate"
+
+[language-server.asm-lsp]
+command = "asm-lsp"
+
+# ───────── Languages ─────────
 
 [[language]]
-name = "javascript"
-language-servers = [ { name = "tailwindcss-language-server", except-features = [ "format" ] }, "biome" ]
+name = "rust"
 auto-format = true
+rulers = [100]
 
 [[language]]
 name = "java"
-language-servers = [ { name = "jdtls", except-features = [ "format" ] }, "biome" ]
+auto-format = true
+
+[[language]]
+name = "javascript"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
 auto-format = true
 
 [[language]]
@@ -43,34 +43,33 @@ language-servers = [ { name = "typescript-language-server", except-features = [ 
 auto-format = true
 
 [[language]]
-name = "tsx"
-language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
-auto-format = true
-
-[[language]]
 name = "jsx"
-language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "tailwindcss-ls", "biome" ]
 auto-format = true
 
 [[language]]
-name = "json"
-language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "biome" ]
+name = "tsx"
+language-servers = [ { name = "typescript-language-server", except-features = [ "format" ] }, "tailwindcss-ls", "biome" ]
+auto-format = true
 
 [[language]]
 name = "json"
 language-servers = [ { name = "vscode-json-language-server", except-features = [ "format" ] }, "biome" ]
 auto-format = true
 
-[language-server.tinymist]
-command = "tinymist"
-config = { formatterMode = "typstyle" }
+[[language]]
+name = "hcl"
+language-servers = [ "terraform-ls" ]
 
 [[language]]
 name = "typst"
-language-servers = ["tinymist"]
-formatter = { command = "typstyle" }
+language-servers = [ "tinymist" ]
 auto-format = true
 
 [[language]]
 name = "markdown"
 rulers = [80]
+
+[[language]]
+name = "gas"
+language-servers = [ "asm-lsp" ]
