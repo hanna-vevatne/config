@@ -11,7 +11,8 @@ set $down j
 set $up k
 set $right l
 
-
+# Startup keyring
+ exec keepassxc
 ### COLORS
 #   Color scheme:
 #   Accent -> #ffb6c1
