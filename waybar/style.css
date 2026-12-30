@@ -54,7 +54,7 @@ window#waybar {
 
 /* Styling for applauncher */
 #custom-applauncher {
-  background-image: url("/home/hanna/documents/app-launcher.svg");
+  background-image: url("/home/hanna/.config/items/app-launcher.svg");
   background-repeat: no-repeat;
   background-position: center;
   background-size: 20px 20px;
