@@ -17,6 +17,8 @@ cargo.features = "all"
 procMacro.enable = true
 imports.granularity.group = "item"
 imports.prefix = "by_crate"
+check.overrideCommand = ["/home/hanna/.local/bin/meanc", "--all-features"]
+diagnostics.enable = false
 
 [language-server.asm-lsp]
 command = "asm-lsp"

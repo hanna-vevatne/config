@@ -2,7 +2,7 @@
 * {
   /* General taskbar font */
   font-family: Maple Mono;
-  border-radius: 8;
+  border-radius: 25px;
   font-size: 10px;
   padding: 0px;
   background: transparent;
@@ -13,17 +13,16 @@
 window#waybar {
   /* Linear gradients for less harsh rounded border radius */
   background-image: linear-gradient(to bottom, #2e3440 100%);
-  border-radius: 8px;
+  border-radius: 12px;
   padding: 0px;
   border-style: none;
-  opacity: 0.8;
+  opacity: 0.7;
 }
 
 /* Spesific icons styling */
 #battery,
 #network,
 #clock,
-#custom-applauncher,
 #tray,
 #workspaces,
 #pulseaudio,
@@ -55,7 +54,12 @@ window#waybar {
 
 /* Styling for applauncher */
 #custom-applauncher {
-  font-weight: bold;
+  background-image: url("/home/hanna/documents/app-launcher.svg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 20px 20px;
+  min-width: 28px;
+  margin: 0 4px;
   transition-duration: 120ms;
 }
 
@@ -136,3 +140,5 @@ window#waybar {
   color: #d8dee9;
   background-color: #bf616a;
 }
+
+/* all my homeis hate duplicate icons */

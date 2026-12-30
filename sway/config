@@ -39,7 +39,7 @@ exec nm-applet
 ### OUTPUTS
 #
 # WALLPAPER
-    output * bg /usr/share/backgrounds/sway/bg_jellyfish-purple.jpg fill
+    output * bg /usr/share/backgrounds/sway/train-stop.jpg fill
                     # STRAY_KITTY_CLUB-pink.png
                     # bg_mg-pink.jpg
                     # bg_starrysky-blue.jpeg
@@ -266,5 +266,11 @@ bar {
 #        inactive_workspace #32323200 #32323200 #5c5c5c
 #    }
 }
+
+mode "passthrough" {
+    bindsym $mod+Shift+Escape mode default
+}
+bindsym $mod+Shift+Escape mode passthrough
+
 
 include /etc/sway/config.d/*

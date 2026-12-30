@@ -5,8 +5,8 @@
   "margin-bottom": 0,
   "margin-top":  0, 
   "position": "bottom",
-  "margin-right": 80,
-  "margin-left": 80,
+  "margin-right": 300,
+  "margin-left": 300,
   "modules-left": [
     "hyprland/workspaces",
     "sway/workspaces"
@@ -32,7 +32,7 @@
     "tooltip": false
   },
   "custom/applauncher": {
-    "format": "O",
+    "format": " ",
     "on-click": "pgrep wofi >/dev/null 2>&1 && killall wofi || wofi --show drun --location=top -y 15",
     "tooltip": false
   },
